@@ -65,7 +65,7 @@ Any keyword works — here are popular examples:
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/genlayer-news-sentiment-oracle
+git clone https://github.com/timmyspurs12/genlayer-news-sentiment-oracle
 cd genlayer-news-sentiment-oracle
 ```
 
@@ -215,11 +215,9 @@ genlayer-news-sentiment-oracle/
 
 | Contract | Address |
 |---|---|
-| NewsSentimentOracle | *(update after deployment)* |
-| SentimentPredictionMarket | *(update after deployment)* |
-| SentimentTrendTracker | *(update after deployment)* |
-
----
+| NewsSentimentOracle | 0x2Dbb0fa0f5Dc606058BF1f004482Aea4978CE5BD |
+| SentimentPredictionMarket | 0x6e77435bC662c6132c3358Ab5d1CF085f82438dF |
+| SentimentTrendTracker | 0xDbD5559c4F291b0dFfB1514552737EE62f46b5C8 |
 
 ## Why This Is Powerful
 
